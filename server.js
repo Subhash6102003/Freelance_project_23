@@ -12,7 +12,29 @@ const PORT = Number(process.env.PORT) || 3400;
 const ADMIN_PASSWORD = process.env.ADMIN_PASSWORD || 'scalewithhuzaif';
 
 app.use(express.json({ limit: '1mb' }));
-app.use(express.static(path.join(__dirname, 'public')));
+
+const ALLOWED_STATIC = new Set([
+  'styles.css',
+  'app.js',
+  'reels-player.js',
+  'admin.js',
+  'index.html',
+  'services.html',
+  'reels.html',
+  'about.html',
+  'admin.html'
+]);
+
+app.get('/', (_req, res) => {
+  res.sendFile(path.join(__dirname, 'index.html'));
+});
+
+app.get('/:file', (req, res, next) => {
+  if (ALLOWED_STATIC.has(req.params.file)) {
+    return res.sendFile(path.join(__dirname, req.params.file));
+  }
+  return next();
+});
 
 function validatePayload(body) {
   const required = [
@@ -170,19 +192,19 @@ app.get('/api/admin/leads/:id/email', requireAdmin, (req, res) => {
 });
 
 app.get('/services', (_req, res) => {
-  res.sendFile(path.join(__dirname, 'public', 'services.html'));
+  res.sendFile(path.join(__dirname, 'services.html'));
 });
 
 app.get('/reels', (_req, res) => {
-  res.sendFile(path.join(__dirname, 'public', 'reels.html'));
+  res.sendFile(path.join(__dirname, 'reels.html'));
 });
 
 app.get('/about', (_req, res) => {
-  res.sendFile(path.join(__dirname, 'public', 'about.html'));
+  res.sendFile(path.join(__dirname, 'about.html'));
 });
 
 app.get('/admin', (_req, res) => {
-  res.sendFile(path.join(__dirname, 'public', 'admin.html'));
+  res.sendFile(path.join(__dirname, 'admin.html'));
 });
 
 if (require.main === module) {

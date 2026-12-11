@@ -150,7 +150,7 @@
             </div>
             <div style="display:flex;flex-wrap:wrap;gap:10px;">
               <a id="reel-modal-ig-link" href="#" target="_blank" rel="noopener noreferrer" class="hbtn hbtn-primary">Watch on Instagram ↗</a>
-              <a href="/#generator" class="hbtn hbtn-ghost" id="reel-modal-cta">Get Your Game Plan</a>
+              <a href="./#generator" class="hbtn hbtn-ghost" id="reel-modal-cta">Get Your Game Plan</a>
             </div>
           </div>
         </div>
