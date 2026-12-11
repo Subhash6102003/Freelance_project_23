@@ -984,10 +984,10 @@ h2 {
 
 .reel-card-iframe {
   position: absolute;
-  top: -58px;
+  top: -62px;
   left: 0;
   width: calc(100% + 22px);
-  height: calc(100% + 220px);
+  height: calc(100% + 224px);
   border: 0;
   display: block;
   pointer-events: none;
