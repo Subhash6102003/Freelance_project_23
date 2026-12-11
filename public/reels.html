@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Reels &amp; Proof Vault (@scalewithhuzaif) — Scale With Huzaif</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@400;500;600;700;800&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="hnav">
+    <nav class="bar" aria-label="Primary navigation">
+      <a href="/" class="brand">
+        <span class="brand-badge">S</span>
+        <span class="brand-name">scalewithhuzaif</span>
+      </a>
+      <div class="nav-links">
+        <a href="/">Home</a>
+        <a href="/services">Services</a>
+        <a href="/reels" class="is-current">Reels &amp; Proof</a>
+        <a href="/about">About</a>
+      </div>
+      <div class="nav-right">
+        <a href="/#generator" class="hbtn hbtn-primary nav-cta">Get Your Personalized Content Game Plan</a>
+        <button type="button" class="nav-toggle" id="nav-toggle" aria-expanded="false" aria-controls="mobile-menu" aria-label="Toggle navigation">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </nav>
+    <div class="mobile-menu" id="mobile-menu" hidden>
+      <a href="/">Home</a>
+      <a href="/services">Services</a>
+      <a href="/reels">Reels &amp; Proof</a>
+      <a href="/about">About</a>
+      <a href="/#generator">Content Game Plan</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-hero container">
+      <div class="page-hero-card dot-grid">
+        <span class="pill-tag">Verified @scalewithhuzaif</span>
+        <h1>Real Reels, real hook tests, and real DM conversion numbers.</h1>
+        <p>Every strategy we build for clients is battle-tested in public on Huzaif’s own Instagram page. Filter by pillar below or open any Reel directly on Instagram.</p>
+        <div class="hero-actions">
+          <a href="https://www.instagram.com/scalewithhuzaif/reels/" target="_blank" rel="noopener noreferrer" class="hbtn hbtn-primary">Open @scalewithhuzaif on IG ↗</a>
+          <a href="https://app.notion.com/p/20-Viral-Fonts-STEAL-IT-c33d1c4266ea83aaae9301265c767db0?source=copy_link" target="_blank" rel="noopener noreferrer" class="hbtn hbtn-ghost">Steal 20 Viral Fonts (Free Notion) ↗</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section container">
+      <div class="stepper" id="reel-filters">
+        <button type="button" class="step-pill is-active" data-filter="all">All Reels (12)</button>
+        <button type="button" class="step-pill" data-filter="hooks">Viral Hooks &amp; Packaging</button>
+        <button type="button" class="step-pill" data-filter="settings">IG Settings &amp; Trial Reels</button>
+        <button type="button" class="step-pill" data-filter="funnels">Ideation &amp; DM Funnels</button>
+      </div>
+
+      <div class="reels-grid" id="reels-vault-grid"></div>
+    </section>
+  </main>
+
+  <footer class="foot container">
+    <div class="foot-row">
+      <div class="foot-left">
+        <span>© 2026 Scale With Huzaif</span>
+        <a href="/">Home</a>
+        <a href="/services">Services</a>
+        <a href="/reels">Reels &amp; Proof</a>
+        <a href="/about">About</a>
+      </div>
+      <div class="foot-right"><span>Verified @scalewithhuzaif</span></div>
+    </div>
+    <div class="foot-watermark" aria-hidden="true">ScaleWithHuzaif</div>
+  </footer>
+
+  <script src="reels-player.js"></script>
+  <script>
+    const t = document.getElementById('nav-toggle'), m = document.getElementById('mobile-menu');
+    if (t && m) t.addEventListener('click', () => { const o = t.getAttribute('aria-expanded') === 'true'; t.setAttribute('aria-expanded', String(!o)); m.hidden = o; });
+  </script>
+</body>
+</html>

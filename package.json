@@ -1,0 +1,14 @@
+{
+  "name": "content-gameplan-platform",
+  "version": "1.0.0",
+  "description": "AI-Powered Personalized Content Game Plan & Marketing Agency Lead Generation Platform",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node tests/api.test.js"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2"
+  }
+}

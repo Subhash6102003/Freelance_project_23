@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>About Huzaif Khan (@scalewithhuzaif) — Scale With Huzaif</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@400;500;600;700;800&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="hnav">
+    <nav class="bar" aria-label="Primary navigation">
+      <a href="/" class="brand">
+        <span class="brand-badge">S</span>
+        <span class="brand-name">scalewithhuzaif</span>
+      </a>
+      <div class="nav-links">
+        <a href="/">Home</a>
+        <a href="/services">Services</a>
+        <a href="/reels">Reels &amp; Proof</a>
+        <a href="/about" class="is-current">About</a>
+      </div>
+      <div class="nav-right">
+        <a href="/#generator" class="hbtn hbtn-primary nav-cta">Get Your Personalized Content Game Plan</a>
+        <button type="button" class="nav-toggle" id="nav-toggle" aria-expanded="false" aria-controls="mobile-menu" aria-label="Toggle navigation">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </nav>
+    <div class="mobile-menu" id="mobile-menu" hidden>
+      <a href="/">Home</a>
+      <a href="/services">Services</a>
+      <a href="/reels">Reels &amp; Proof</a>
+      <a href="/about">About</a>
+      <a href="/#generator">Content Game Plan</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-hero container">
+      <div class="page-hero-card dot-grid">
+        <span class="pill-tag">Founder · Huzaif Khan</span>
+        <h1>Building profitable brands on Instagram through organic acquisition systems.</h1>
+        <p>Scale With Huzaif was built around one thesis: you don’t need a massive ad budget or millions of followers to build a six- or seven-figure inbound pipeline on Instagram.</p>
+        <div class="hero-actions">
+          <a href="/#generator" class="hbtn hbtn-primary">Get Your Personalized Content Game Plan</a>
+          <a href="https://www.instagram.com/scalewithhuzaif/reels/" target="_blank" rel="noopener noreferrer" class="hbtn hbtn-ghost">Instagram @scalewithhuzaif ↗</a>
+          <a href="https://www.threads.com/@scalewithhuzaif" target="_blank" rel="noopener noreferrer" class="hbtn hbtn-ghost">Threads ↗</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section container">
+      <div class="two-col-band">
+        <article class="band-card band-cream dot-grid">
+          <span class="pill-tag">Our Philosophy</span>
+          <h2>Content is only half the equation. DMs are where revenue happens.</h2>
+          <p>
+            Most creators chase views without a conversion mechanism. At Scale With Huzaif, every Reel is engineered with three layers: a scroll-stopping visual hook, retention-paced delivery, and a friction-free DM or lead-magnet trigger.
+          </p>
+          <ul class="clean-list">
+            <li><strong>Tested in public:</strong> 372K+, 143K+, and 105K+ view breakouts on our own account</li>
+            <li><strong>Built for buyers:</strong> Topics reverse-engineered from real sales objections</li>
+            <li><strong>Zero guesswork:</strong> Trial Reel A/B testing validates hooks before scaling</li>
+          </ul>
+        </article>
+
+        <article class="band-card band-espresso">
+          <span class="pill-tag pill-yellow">Direct Access</span>
+          <h2>Ready to build your organic acquisition system?</h2>
+          <p>
+            Generate your AI-powered Content Game Plan in 90 seconds to see the exact pillars, hooks, and 30-day roadmap for your business—or message <strong>“Scale”</strong> directly on Instagram.
+          </p>
+          <div style="display:flex;flex-wrap:wrap;gap:12px;">
+            <a href="/#generator" class="hbtn hbtn-yellow">Get Your Personalized Content Game Plan</a>
+            <a href="https://ig.me/m/scalewithhuzaif" target="_blank" rel="noopener noreferrer" class="hbtn hbtn-ghost" style="color:var(--page);border-color:rgba(248,245,236,0.35);">DM “Scale” ↗</a>
+          </div>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="foot container">
+    <div class="foot-row">
+      <div class="foot-left">
+        <span>© 2026 Scale With Huzaif</span>
+        <a href="/">Home</a>
+        <a href="/services">Services</a>
+        <a href="/reels">Reels &amp; Proof</a>
+        <a href="/about">About</a>
+      </div>
+      <div class="foot-right"><span>Huzaif Khan · @scalewithhuzaif</span></div>
+    </div>
+    <div class="foot-watermark" aria-hidden="true">ScaleWithHuzaif</div>
+  </footer>
+
+  <script>
+    const t = document.getElementById('nav-toggle'), m = document.getElementById('mobile-menu');
+    if (t && m) t.addEventListener('click', () => { const o = t.getAttribute('aria-expanded') === 'true'; t.setAttribute('aria-expanded', String(!o)); m.hidden = o; });
+  </script>
+</body>
+</html>
